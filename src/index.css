@@ -423,6 +423,14 @@ button {
   }
 }
 
+/*CSS rules for mobile screen sizes*/
+@media only screen and (max-width: 400px) {
+  #about-pictures img{
+    width: 8rem;
+    height: 8rem;
+  }
+}
+
 /*CSS rules for tablet screen sizes and up*/
 @media only screen and (min-width: 768px) {
   #full-name {
