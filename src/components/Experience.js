@@ -17,11 +17,16 @@ class Experience extends Component {
                   <div className="experience-title">
                     Insurasales <ArrowOutwardIcon fontSize="small"/>
                   </div>
-                  <span className="experience-subtitle">Frontend Developer</span>
+                  <span className="experience-subtitle">Full-Stack Developer</span>
                   <ul>
                     <li className="experience-description">
                         Vue.js Development: Built and maintained core Vue.js + Laravel application with focus on 
                         scalability, performance, and maintainability. 
+                    </li>
+                    <li className="experience-description">
+                        API Integration & Backend Development: Engineered and integrated RESTful APIs, ensuring 
+                        seamless data flow and optimal performance across the stack through direct backend implementation
+                        and cross-team collaboration.
                     </li>
                     <li className="experience-description">
                         Responsive Design Optimization: Conducted a comprehensive audit and overhaul of 
@@ -58,7 +63,7 @@ class Experience extends Component {
                   <span className="experience-subtitle">UX/UI Developer</span>
                   <ul>
                     <li className="experience-description">
-                        Contract System Development: Designed and implemented a Vue.js 2-based contract 
+                        Contract System Development: Designed and implemented a Vue.js 2 contract 
                         system for insurance agents, enabling streamlined selection, Q&A, e-signatures, and 
                         database integration.  
                     </li>
