@@ -11,7 +11,7 @@ class Contact extends Component {
           <div>
             <h3 className="section-header">CONTACT</h3>
             <div id="contact-links">
-              <a className="contact-link" href="mailto:acasbury25@aol.com">acasbury25@aol.com</a>
+              <a className="contact-link" href="mailto:austin.asbury.dev@gmail.com">austin.asbury.dev@gmail.com</a>
               <a className="contact-link" href="tel:570-624-1138">570-624-1138</a>
             </div>
           </div>
