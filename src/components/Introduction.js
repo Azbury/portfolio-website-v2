@@ -21,7 +21,7 @@ const Introduction = () => {
           <div className="d-flex flex-column">
             <div id="introduction-header">
               <h1 id="full-name">AUSTIN ASBURY</h1>
-              <h2 id="job-title">Full-Stack Developer</h2>
+              <h2 id="job-title">Frontend Developer</h2>
             </div>
             <div className="social-media-buttons">
               <a href="https://www.linkedin.com/in/austin-asbury/" className="social-media-button" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
@@ -34,7 +34,7 @@ const Introduction = () => {
         <div id="introduction" className="d-flex d-xl-none">
           <div id="introduction-header">
             <h1 id="full-name">AUSTIN ASBURY</h1>
-            <h2 id="job-title">Full-Stack Developer</h2>
+            <h2 id="job-title">Frontend Developer</h2>
           </div>
           <CartoonAustinMain/>
           <div className="social-media-buttons">
